@@ -1,4 +1,4 @@
-## start minicube
+## Start minicube
 ```
 minikube start --driver=docker
 ```
